@@ -1,0 +1,4 @@
+{% assign link = site.data.profiledata.amymialee.links[page.link] | default: "/404.html" %}
+<script>
+    window.location.href = "{{ link }}";
+</script>
